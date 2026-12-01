@@ -1,0 +1,65 @@
+# Node and web build artifacts
+**/node_modules/
+**/.next/
+**/.vercel/
+**/.eve/
+**/.output/
+**/dist/
+**/build/
+**/coverage/
+
+# Local environment and credentials (keep example templates)
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python virtual environments and bytecode
+**/venv/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+
+# Temporary and operating system files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Sensitive files and credential-bearing configuration
+**/*api-key*
+**/*apikey*
+**/*token*
+**/*secret*
+**/*credential*
+**/*password*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.jks
+**/*.keystore
+**/*.crt
+**/*.cer
+**/*.der
+**/*.p7b
+**/*.p7c
+
+# Local IDE state, logs, databases, and backups
+**/.vscode/
+**/.idea/
+**/.fleet/
+**/*.log
+**/logs/
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/*.dump
+**/*.backup
+**/*.bak
+**/*.sql.gz

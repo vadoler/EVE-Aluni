@@ -1,0 +1,5 @@
+import { z } from "zod";
+
+export const memoryCategorySchema = z.enum(["preference", "project_context", "workflow", "fact"]);
+export const memorySearchInputSchema = z.object({ query: z.string().trim().min(1).max(256).refine((value) => !/[\u0000-\u001f\u007f]/.test(value)), categories: z.array(memoryCategorySchema).max(4).optional(), limit: z.number().int().min(1).max(8).default(5) }).strict();
+export const memorySearchOutputSchema = z.object({ query: z.string().max(256), results: z.array(z.object({ id: z.string().uuid(), category: memoryCategorySchema, content: z.string().min(1).max(2_000), source: z.object({ type: z.enum(["user_explicit", "host_context", "workflow_summary", "verified_fact"]), reference: z.string().max(256).nullable() }).strict(), createdAt: z.string().datetime(), updatedAt: z.string().datetime(), expiresAt: z.string().datetime().nullable(), priority: z.number().int().min(0).max(5), metadata: z.object({ label: z.string().max(64).optional(), tags: z.array(z.string().max(32)).max(8).optional() }).strict(), score: z.number().finite().nonnegative() }).strict()).max(8) }).strict();
