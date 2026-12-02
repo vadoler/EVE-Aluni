@@ -39,7 +39,8 @@ C:\JARVIS_WORKSPACE\
 ├── ALUNATEK-JARVIS\                 Producto principal
 ├── JARVIS-EVE-SPIKE\                Laboratorio Eve independiente
 ├── JARVIS_WORKSPACE.code-workspace  Workspace de VS Code con ambos proyectos
-└── README.md                         Este documento maestro
+├── LICENSE                          Licencia del Proyecto
+└── README.md                        Este documento maestro
 ~~~
 
 El archivo de VS Code reúne ambos folders en una ventana. No los convierte en un solo paquete ni mezcla sus dependencias. Cada proyecto se instala, ejecuta y valida desde su propia carpeta.
