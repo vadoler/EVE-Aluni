@@ -50,6 +50,9 @@ $RECYCLE.BIN/
 **/*.p7b
 **/*.p7c
 
+# ALUNATEK-JARVIS is maintained as an independent sibling repository
+/ALUNATEK-JARVIS/
+
 # Local IDE state, logs, databases, and backups
 **/.vscode/
 **/.idea/

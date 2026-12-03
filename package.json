@@ -1,0 +1,17 @@
+{
+  "name": "jarvis-workspace",
+  "private": true,
+  "description": "Convenience commands for the ALUNATEK-JARVIS project",
+  "scripts": {
+    "setup": "npm --prefix ./ALUNATEK-JARVIS ci",
+    "typecheck": "npm --prefix ./ALUNATEK-JARVIS run typecheck",
+    "test": "npm --prefix ./ALUNATEK-JARVIS test",
+    "eval:specialist": "npm --prefix ./ALUNATEK-JARVIS run eval:specialist",
+    "eval": "npm --prefix ./ALUNATEK-JARVIS run eval",
+    "build": "npm --prefix ./ALUNATEK-JARVIS run build",
+    "build:web": "npm --prefix ./ALUNATEK-JARVIS run build:web",
+    "dev": "npm --prefix ./ALUNATEK-JARVIS run dev",
+    "start": "npm --prefix ./ALUNATEK-JARVIS run start",
+    "dev:web": "npm --prefix ./ALUNATEK-JARVIS run dev:web"
+  }
+}

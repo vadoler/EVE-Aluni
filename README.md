@@ -39,7 +39,7 @@ C:\JARVIS_WORKSPACE\
 ├── ALUNATEK-JARVIS\                 Producto principal
 ├── JARVIS-EVE-SPIKE\                Laboratorio Eve independiente
 ├── JARVIS_WORKSPACE.code-workspace  Workspace de VS Code con ambos proyectos
-├── LICENSE                          Licencia del Proyecto
+├── LICENSE                          Licencia del workspace
 └── README.md                        Este documento maestro
 ~~~
 
@@ -334,3 +334,27 @@ No hacer commits, pushes, releases ni publicaciones sin autorización. No subir 
 ALUNATEK-JARVIS es el producto activo y contiene las foundations de Eve, UI, identidad/contexto, autorización, herramientas, auditoría, approvals, persistencia, Knowledge, Memory y especialistas. JARVIS-EVE-SPIKE sigue siendo una referencia experimental independiente. La siguiente evolución debe basarse en evidencia, configuración real y validaciones acordes a cada riesgo, manteniendo la separación entre prototipo, producto y producción.
 
 Los README existentes dentro de ALUNATEK-JARVIS y JARVIS-EVE-SPIKE se conservan como fuentes originales; este archivo es la guía consolidada del workspace.
+# JARVIS Workspace
+
+Este directorio agrupa dos proyectos independientes. `ALUNATEK-JARVIS` es el proyecto principal; `JARVIS-EVE-SPIKE` conserva su propio código, dependencias y lockfile.
+
+## Comandos del proyecto principal
+
+Ejecuta estos comandos desde `C:\JARVIS_WORKSPACE`:
+
+```powershell
+npm run setup
+npm run typecheck
+npm test
+npm run eval:specialist
+npm run eval
+npm run build
+npm run build:web
+npm run dev:web
+```
+
+`npm run setup` instala las dependencias usando el lockfile de `ALUNATEK-JARVIS`. `npm run dev:web` inicia la interfaz web en desarrollo; abre la URL local que Next.js indique en la terminal. Las herramientas de Eve y la UI se siguen configurando dentro de `ALUNATEK-JARVIS`.
+
+Antes de ejecutar `npm run setup`, detén el servidor local en su terminal con `Ctrl+C`; Windows no puede reemplazar algunos binarios nativos de `node_modules` mientras Next/Eve los tienen abiertos.
+
+Para trabajar directamente con el Spike, entra a `JARVIS-EVE-SPIKE` y usa su propio `npm ci` y scripts.
